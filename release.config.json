@@ -16,7 +16,8 @@
             "requiredExtensions": [
                 ".deb",
                 ".AppImage",
-                ".rpm"
+                ".rpm",
+                ".tar.gz"
             ]
         },
         "macos": {
