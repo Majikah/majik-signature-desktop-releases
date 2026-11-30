@@ -1,0 +1,72 @@
+{
+  "version": "1.2.0",
+  "tag": "v1.2.0",
+  "product": "Majik Signature",
+  "repository": "Majikah/majik-signature-desktop-releases",
+  "generatedAt": "2026-11-30T23:56:35.625Z",
+  "changelog": "CHANGELOG.md",
+  "assets": [
+    {
+      "filename": "Majik Signature_1.2.0_amd64.AppImage",
+      "size": 168761848,
+      "sha256": "e48382eef29b0a0accae10af2334b929fd2a5dd837ea21b641eee5dbd9859b2a"
+    },
+    {
+      "filename": "Majik Signature_1.2.0_amd64.deb",
+      "size": 99934904,
+      "sha256": "55b8b35f8787a005e9ed8173696cca467b23a6fa3dcd5aff19c3c8397aed82c0"
+    },
+    {
+      "filename": "Majik Signature_1.2.0_x64_en-US.msi",
+      "size": 129839104,
+      "sha256": "21fde8a5389755886e6bf8c59b87c868014a33677420e50b10977bdac4425d5c"
+    },
+    {
+      "filename": "Majik Signature_1.2.0_x64-setup.exe",
+      "size": 90885040,
+      "sha256": "a087dcd1e84cad221711213c00fcc0415455123fb8ede0c4b266624fe99797f6"
+    },
+    {
+      "filename": "Majik Signature_1.2.0_x86_64.tar.gz",
+      "size": 99934072,
+      "sha256": "dbcc10cdc50d3df277ddd0bee7b9e8e06493e7bdec76d9b8a400eebce688ed56"
+    },
+    {
+      "filename": "Majik Signature-1.2.0-1.x86_64.rpm",
+      "size": 99943536,
+      "sha256": "b320b45a35418e2c4aa590b86ebe609ee8a51a18de33b4fe02cbe27d32cb7e53"
+    },
+    {
+      "filename": "majik-signature_1.2.0.0_x64.msix",
+      "size": 124196499,
+      "sha256": "99f36e53960f7894d7b9deac821182135212ffb168002c42fe4f4134d1c38cef"
+    }
+  ],
+  "releaseMetadata": [
+    {
+      "filename": "RELEASE-MANIFEST.json",
+      "size": 1941,
+      "sha256": "66d965ede509994e067101dce121cc2532dddc26552f04904137b5a52b2ee60e"
+    },
+    {
+      "filename": "SHA256SUMS.txt",
+      "size": 1036,
+      "sha256": "80f16fadef7510f24e000982ffe0b0ce0831cecc1bdef4d67386f8fefad7a12e"
+    },
+    {
+      "filename": "SBOM.spdx.json",
+      "size": 691503,
+      "sha256": "7b3d8bedfc2e2f4aef1201195e0a5bccc40ab0f4a2ccb801e9f125b352722ad4"
+    },
+    {
+      "filename": "SBOM_REPORT.md",
+      "size": 24985,
+      "sha256": "5c1b1b2d574074c0b69da6473f5a2195078a6cfe80fe1774a590a5f49c69a878"
+    },
+    {
+      "filename": "MAJIK-SIGNATURE.mjksmap",
+      "size": 92062,
+      "sha256": "3ec2fc7e679c73243b261877566743c3f855755c3179f6dd6610b50fba664f85"
+    }
+  ]
+}
