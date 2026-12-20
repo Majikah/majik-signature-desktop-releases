@@ -23,12 +23,12 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "@majikah/majik-key": "^1.1.0",
-    "@majikah/majik-signature": "^1.6.0",
-    "@types/node": "^26.6.11",
+    "@majikah/majik-key": "^1.4.0",
+    "@majikah/majik-signature": "^2.3.0",
+    "@types/node": "^26.6.12",
     "dotenv": "^18.0.10",
     "jszip": "^3.10.2",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
