@@ -3,7 +3,7 @@
   "tag": "v2.0.0",
   "product": "Majik Signature",
   "repository": "Majikah/majik-signature-desktop-releases",
-  "generatedAt": "2026-12-20T19:19:27.892Z",
+  "generatedAt": "2026-12-20T19:33:54.909Z",
   "changelog": "CHANGELOG.md",
   "assets": [
     {
@@ -46,27 +46,27 @@
     {
       "filename": "RELEASE-MANIFEST.json",
       "size": 1944,
-      "sha256": "9304cb646a0c776da6c5a00c96760dfa883d83018d78ca5d0ba7ab89e149d12e"
+      "sha256": "d693a777bbbe317724da08b6bfd96797b29c1a68c747f144829878cfa7faeda3"
     },
     {
       "filename": "SHA256SUMS.txt",
       "size": 1036,
-      "sha256": "1d8d9e6e11701932daa58669cbf3e776ba11563cdda847850fdcded41b342377"
+      "sha256": "191b47168e6e7f3cba4d697c2d6f68cd293e35a255564c2650f938ca4104f027"
     },
     {
       "filename": "SBOM.spdx.json",
       "size": 719162,
-      "sha256": "4e0bb13c0d522cddcad379ee54a836f3f015a06b0fe31f5741e1280f26ec9d36"
+      "sha256": "4a0f8ddcd9fa0937eb2f75ea29f688ecbd0e025428966902f0a46c59328792bd"
     },
     {
       "filename": "SBOM_REPORT.md",
       "size": 26461,
-      "sha256": "0479ba493e0b0e657e2b61279dd93fa8a0d455f6cebfbf5ec08531eb5edf0640"
+      "sha256": "4dbefe7a646cb4df3ee4802a15535a7470e79203c47d49c3c4766bd5b8a98a26"
     },
     {
       "filename": "MAJIK-SIGNATURE.mjksmap",
       "size": 100511,
-      "sha256": "02a2a18d0e0acdd323442d9ec03df4fd2b8f5b1c59613794436081b342833358"
+      "sha256": "e13780ac37adbc7b606f8f3a46504f49c73c940bd497ecc8cd8bc2cf0915154e"
     }
   ]
 }
