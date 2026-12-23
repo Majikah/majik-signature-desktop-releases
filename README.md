@@ -16,15 +16,17 @@ The desktop application combines a React and TypeScript interface, a Tauri 2 and
 
 ## Current release status
 
-**Updated: 21 December 2026**
+**Updated: 23 December 2026**
 
-The desktop source has advanced to **v2.0.0**. The v2.0.0 GitHub Release is currently a **draft** and has not yet been publicly published. Its staged assets include a Windows x64 installer and Linux x86_64 packages, together with release checksums, a release manifest, an SPDX software bill of materials (SBOM), an SBOM report, and a signed release map.
+**Majik Signature Desktop v2.0.0 is published.** The official GitHub Release was published on 20 December 2026 at 19:35 UTC (21 December 2026, 03:35 Philippine Time). It is the latest published release and supersedes v1.3.0.
 
-Until the v2.0.0 draft is published, the latest published release remains **v1.3.0**. For public downloads, use the latest published release rather than treating draft assets as a production release.
+The published release includes Windows x64 installers and MSIX packages, plus Linux x86_64 packages. Available release assets include the Windows .exe, .msi, and .msix packages; Linux .AppImage, .deb, .rpm, and .tar.gz packages; SHA256SUMS.txt; RELEASE-MANIFEST.json; an SPDX SBOM; an SBOM report; the release changelog; and the signed release map.
 
-- **[Latest published release](https://github.com/Majikah/majik-signature-desktop-releases/releases/latest)**
+- **[Download Majik Signature Desktop v2.0.0](https://github.com/Majikah/majik-signature-desktop-releases/releases/tag/v2.0.0)**
+- [Latest published release](https://github.com/Majikah/majik-signature-desktop-releases/releases/latest)
 - [All releases and release notes](https://github.com/Majikah/majik-signature-desktop-releases/releases)
-- [v2.0.0 draft release](https://github.com/Majikah/majik-signature-desktop-releases/releases/tag/v2.0.0)
+
+Download only from the official release page and verify the downloaded package against the published SHA-256 checksums. The published v2.0.0 release targets Windows x64 and Linux x86_64; macOS is not currently a configured release target.
 
 ## What changed in v2.0.0
 
